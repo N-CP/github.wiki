@@ -6,7 +6,7 @@
 1.	GitHub Account 
 2.	GitBash
 
-Creating a repository on GitHub :
+**Creating a repository on GitHub :**
 	
 After you create your repository on GitHub, you can customize its settings and content.
 
