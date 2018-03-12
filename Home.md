@@ -1,1 +1,19 @@
-Welcome to the github wiki!
+### **Welcome to the github wiki!**
+
+## **INDEX**
+
+### **1.AWS Documentaion**
+
+* [mount-s3-on-ec2-instance](https://github.com/N-CP/aws-s3-mounting/wiki/Mount-S3-on-ec2)
+
+### **2.AZURE Documentation**
+
+* [AZURE HDInsight](https://github.com/N-CP/azure/wiki/Create-HDInsight-Cluster-in-MS-AZURE)
+
+### **3.Connection Documentation**
+
+* [Eclipse -Scala Connection](https://github.com/N-CP/eclipse-scala/wiki/Eclipse-Scala)
+
+* [PySpark with Pycharm](https://github.com/N-CP/eclipse-scala/wiki/PySpark-with-PyCharm)
+
+
