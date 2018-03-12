@@ -83,6 +83,29 @@ commit needs a commit message.
 
 •	check that your File or directory is uploaded or not.
 
+12. Create new branch using following command
+
+     $git checkout -b "branch name"
+
+<kbd>![craetebranch](https://github.com/N-CP/github/blob/master/Capture.JPG)</kbd>
+
+13. Change the current branch using following command
+
+    $git checkout "branch name"
+
+<kbd>![change](https://github.com/N-CP/github/blob/master/Capture1.JPG)</kbd>
+
+14. List all branches present in your account use following command
+
+    $git branch -a
+
+<kbd>![list branch](https://github.com/N-CP/github/blob/master/Capture2.JPG)</kbd>
+
+15. List remote branches using following command
+
+    $ git branch -r
+
+<kbd>![remotebranch](https://github.com/N-CP/github/blob/master/Capture3.JPG)</kbd>
 
 
 
