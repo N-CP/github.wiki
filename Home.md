@@ -22,5 +22,5 @@
 
 ### **4.Linux **
 
-*[Linux Commands with Description]() 
+*[Linux Commands with Description](https://github.com/N-CP/github/wiki/Linux-Commands-with-Description) 
 
