@@ -20,7 +20,7 @@
 
 * [Github Using Git-Bash](https://github.com/N-CP/github/wiki/Upload-files-to-Github-using-command-prompt)
 
-### **4.Linux **
+### **4.Linux**
 
-*[Linux Commands with Description](https://github.com/N-CP/github/wiki/Linux-Commands-with-Description) 
+* [Linux Commands with Description](https://github.com/N-CP/github/wiki/Linux-Commands-with-Description) 
 
