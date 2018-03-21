@@ -8,6 +8,8 @@
 
 * [Install Apache Airflow on AWS](https://github.com/N-CP/AIRFLOW/wiki/Install-Apache-Airflow-on-AWS)
 
+* [AWS Curriculum](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Curriculum)
+
 ### **2.AZURE Documentation**
 
 * [AZURE HDInsight](https://github.com/N-CP/azure/wiki/Create-HDInsight-Cluster-in-MS-AZURE)
