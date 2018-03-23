@@ -14,6 +14,8 @@
 
 * [AZURE HDInsight](https://github.com/N-CP/azure/wiki/Create-HDInsight-Cluster-in-MS-AZURE)
 
+* [Create Windows Virtual Machine on Azure Portal](https://github.com/N-CP/azure/wiki/Create-Windows-Virtual-Machine-on-Azure-Portal)
+
 ### **3.Connection Documentation**
 
 * [Eclipse -Scala Connection](https://github.com/N-CP/eclipse-scala/wiki/Eclipse-Scala)
