@@ -12,6 +12,8 @@
 
 ### **2.AZURE Documentation**
 
+* [AZURE Free Account Creation](https://github.com/N-CP/azure/wiki/Create-Free-Account-on-Azure)
+
 * [AZURE HDInsight](https://github.com/N-CP/azure/wiki/Create-HDInsight-Cluster-in-MS-AZURE)
 
 * [Create Windows Virtual Machine on Azure Portal](https://github.com/N-CP/azure/wiki/Create-Windows-Virtual-Machine-on-Azure-Portal)
