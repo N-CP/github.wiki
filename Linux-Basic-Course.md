@@ -1,4 +1,4 @@
-## **About this course**
+## **Describe**
 
 Linux Atomic training is about training the enthusiasts through a customized course for training enthusiasts. This Linux training emphasizes professional to learn how to learn through basics to advance stages of linux os .The Course will have below structure
 
