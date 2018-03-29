@@ -10,8 +10,8 @@ This course is designed as a leap towards more Basics & advanced topics.Linux is
 
 ## **Course Level**
 
-[Linux Basic Course](https://github.com/N-CP/github/wiki/Linux-Basic-Course-Content)    **<<--Start your Linux journey here**
+[Linux Basic Course](https://github.com/N-CP/github/wiki/Linux-Basic-Course-Content)    _**<<--Start your Linux journey here**_
 
-[Linux Intermediate Course](https://github.com/N-CP/github/wiki/Linux-Intermediate-Course-Content)     **<<--Jump to Intermediate topics here**
+[Linux Intermediate Course](https://github.com/N-CP/github/wiki/Linux-Intermediate-Course-Content)     _**<<--Jump to Intermediate topics here**_
 
-[Linux Advance Course](https://github.com/N-CP/github/wiki/Linux-Advance-Course)   **<<-- Jump to advance topics here**
+[Linux Advance Course](https://github.com/N-CP/github/wiki/Linux-Advance-Course)   _**<<-- Jump to advance topics here**_
