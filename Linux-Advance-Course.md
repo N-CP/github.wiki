@@ -1,8 +1,8 @@
-## **About this course**
+## **Describe**
 
 The prerequisites for this level is to learn basics and intermediate level. At this level user learns all the system admin techniques. This course encompasses below topics.
 
-Course Curriculum
+## **Course Curriculum**
  
     * Duration : 8 Days
     * Prerequisites : Basic Understanding of Computer
