@@ -2,6 +2,12 @@
 
 Linux Atomic training is about training the enthusiasts through a customized course for training enthusiasts. This Linux training emphasizes professional to learn how to learn through basics to advance stages of linux os .The Course will have below structure
 
+## **Course Curriculum**
+
+     * Duration : 5 Days
+     * Prerequisites : Basic Understanding of Computer
+     * Level : Beginner
+
 |Day  |Agenda      |Topic     |Duration|
 |-----|------------|----------|------- |
 |Day 1|Introduction|Emphasis on OS platform|60 minutes|
