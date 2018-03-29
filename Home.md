@@ -4,7 +4,7 @@
 
 ### **1.AWS Documentaion**
 
-* [AWS Curriculum](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Curriculum)
+* [AWS Curriculum](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Course-Content)
 
 * [AWS EC2 Instance](https://github.com/N-CP/AWS-PPTs/wiki/AWS-EC2-Instance)
 
@@ -33,6 +33,8 @@
 * [Github Using Git-Bash](https://github.com/N-CP/github/wiki/Upload-files-to-Github-using-command-prompt)
 
 ### **5.Linux**
+
+* [Linux Curriculum](https://github.com/N-CP/github/wiki/Linux-Curriculam)
 
 * [Linux Commands with Description](https://github.com/N-CP/github/wiki/Linux-Commands-with-Description) 
 
