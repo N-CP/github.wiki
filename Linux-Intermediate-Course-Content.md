@@ -1,6 +1,6 @@
 ## **About this Course**
 
-This Level teaches core concepts of shell scripting and how to learn a new scripting language (perl) through golden key concepts. This is 2 weeks course . At the end of the course users are given a 2 day workshop to choose a language , learn on self and teach back same to rest of the students.
+This Level teaches core concepts of shell scripting and how to learn a new scripting language (perl) through golden key concepts. At the end of the course users are given a 2 day workshop to choose a language , learn on self and teach back same to rest of the students.
 
 ## **Course Curriculum**
     
