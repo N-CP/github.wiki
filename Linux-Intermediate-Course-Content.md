@@ -27,11 +27,11 @@ This Level teaches core concepts of shell scripting and how to learn a new scrip
 |     |                 |Interactive Mode Programming|  |
 |     |                 |Script Mode Programming|    |
 |     |                 |Comments in Perl|     |
-|Day 5|Perl Scripting -1|Data types and Variables|60 Minutes|
+|Day 5|Perl Scripting -2|Data types and Variables|60 Minutes|
 |     |                 |Perl operators|    |
 |     |                 |Conditional Statement , ? : Operator|   |
 |     |                 |Loops|    |
-|Day 6|Perl Scripting -1|Perl Subroutines|60 minutes|
+|Day 6|Perl Scripting -3|Perl Subroutines|60 minutes|
 |     |                 |File Handling |    |
 |     |                 |Error Handling|    |
 |     |                 |Regular Expressions|   |
