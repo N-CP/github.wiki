@@ -26,5 +26,5 @@ The prerequisites for this level is to learn basics and intermediate level. At t
 |     |                |Installing and configuring message server|   |
 |Day 7|Advance Linux -7|understanding troubleshooting Techniques|60 minutes|
 |     |                |virtual domain setup and porting your own website|    |
-|Day 8|Advance Linux -8|docker setup Exercise: setup a mockup environment through containerization|60 minutes|
+|Day 8|Advance Linux -8|docker setup Exercise: setup a mockup environment through containerization|120 minutes|
 |     |                |Tesseract,Elasticsearcj,Logstash|   |
