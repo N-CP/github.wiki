@@ -5,7 +5,7 @@ The prerequisites for this level is to learn basics and intermediate level. At t
 ## **Course Curriculum**
  
     * Duration : 8 Days
-    * Prerequisites : Basic Understanding of Computer
+    * Prerequisites : Basic Understanding of Computer and Basic Linux Commands
     * Level : Advance
 
 |Day  |Agenda     |Topic    |Duration|
