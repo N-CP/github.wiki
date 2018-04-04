@@ -18,12 +18,13 @@ The prerequisites for this level is to learn basics and intermediate level. At t
 |Day 3|Advance Linux -3|Installing and configuring ssh and trusted relationship,scp,sftp|60 minutes|
 |     |                |understand multi Tier architecture|   |
 |     |                |understanding Web Communication|    |
-|Day 4|Advance Linux -4|Installing and configuring DNS|60 minutes|
+|Day 4|Advance Linux -4|Installing and configuring DNS|120 minutes|
 |     |                |Installing and configuring Web server|  |
 |Day 5|Advance Linux -5|installing and configuring Application server|60 minutes|
 |     |                |Installing and configuring Mail Server|   |
-|Day 6|Advance Linux -6|Installing and configuring Database Server|60 minutes|
+|Day 6|Advance Linux -6|Installing and configuring Database Server|120 minutes|
 |     |                |Installing and configuring message server|   |
 |Day 7|Advance Linux -7|understanding troubleshooting Techniques|60 minutes|
 |     |                |virtual domain setup and porting your own website|    |
 |Day 8|Advance Linux -8|docker setup Exercise: setup a mockup environment through containerization|60 minutes|
+|     |                |Tesseract,Elasticsearcj,Logstash|   |
