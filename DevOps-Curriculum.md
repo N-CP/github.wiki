@@ -24,182 +24,92 @@ are:
 
 ## **Course Content**
 
-### **1.Introduction to DevOps**
 
-* Background
-
-* Ingredients of DevOps
-
-* DevOps principles
-
-* Challenges
-
-* Domain specific
-
-* Technology specific
-
-* DevOps Toolchain (Practices and Tools)
-
-* SDLC vs Agile/DevOps
-
-* Agile Values and Principles
-
-* What is conventional software development methodology
-
-* Advantages of Agile
-
-* Importance of DevOps in Agile
-
-* What is Continuous Integration
-
-* What is Continuous Delivery
-
-* What is Continuous Deployment
-
-* What is continuous feedback
-
-* Faster deployments using devops
-
-* Collaboration
-
-* How Automation helps devops
-
-* DevOps job market 
-
-### **2. Linux**
-
-* Linux Overview
-
-* What is Operating sytem
-
-* What is Unix, Linux
-
-* Linux vs Windows
-
-* Linux flavours
-
-* Linux Architecture
-
-* What is shell kernel command line utilities
-
-* Linux Boot process
-
-* Linux commands
-
-* Linux admin level commands
-
-* Reading files
-
-* Redirection operators
-
-* Piping
-
-* User management
-
-* Process management
-
-* File system management
-
-* Linux volume manager hands on
-
-* Linux installation using iso
-
-* Directory structure
-
-* Editors
-
-### **3. Scripting**
-
-**a. Shell scripting:**
-
-* She-bang line in shell
-
-* Command line arguments
-
-* Variables
-
-* Loops
-
-* Case statement
-
-* Getopts
-
-* Functions
-
-* Regular expressions
-
-* grep
-
-* Awk
-
-
-**b.Python scripting:**
-
-* Python Introduction
-
-* Features of Python
-
-* Python vs Perl
-
-* Python vs shell
-
-* Interactive mode of programming using python
-
-* Reserved words
-
-* Python indentation
-
-* Python variables
-
-* Python data types
-
-* Numbers
-
-* Strings
-
-* Lists
-
-* Tuples
-
-* Dictionaries
-
-* Loops
-
-* Operators
-
-* Break
-
-* Continue
-
-* pass
-
-* Command line arguments
-
-* Functions
-
-* Lambda functions
-
-* Modules
-
-* Files
-
-* Exception Handling
-
-* Object Oriented concepts
-
-* Class
-
-* Object
-
-* Inheritance
-
-* Polymorphism
-
-* Abstraction
-
-* Method overloading
-
-* Real time modules/scripts used 
+|Day   |Agenda      |Topic           |Duration |
+|------|------------|----------------|---------|
+|Day1  |Introduction to DevOps|Background|120 min.|
+|      |            |Ingredients of DevOps|    |
+|      |            |DevOps principles   |    |
+|      |            |Challenges          |    |
+|      |            |Domain specific     |    |
+|      |            |Technology specific |    |
+|      |            |DevOps Toolchain (Practices and Tools)|   |
+|      |            |SDLC vs Agile/DevOps|    |
+|      |            |Agile Values and Principles|   |
+|      |            |What is conventional software development methodology|   |
+|      |            |Advantages of Agile|    |   
+|      |            |Importance of DevOps in Agile|    |
+|      |            |What is Continuous Integration|   |
+|      |            |What is Continuous Delivery|    |
+|      |            |What is Continuous Deployment|    |
+|      |            |What is continuous feedback|     |
+|      |            |Faster deployments using devops|   |
+|      |            |Collaboration|    |
+|      |            |How Automation helps devops|   |
+|      |            |DevOps job market |     |
+|Day 2 |Linux       |Linux Overview    |180 min.    |
+|      |            |What is Operating system|   |
+|      |            |What is Unix, Linux|    |
+|      |            |Linux vs Windows|    |
+|      |            |Linux flavours   |   |
+|      |            |Linux Architecture|  |
+|      |            |What is shell kernel command line utilities|   |
+|      |            |Linux Boot process|    |
+|      |            |Linux commands    |    |
+|      |            |Linux admin level commands|   |
+|      |            |Reading files   |   |
+|      |            |Redirection operators|    |
+|      |            |Piping |   |
+|      |            |User management|    |
+|      |            |Process management|    |
+|      |            |File system management|   |
+|      |            |Linux volume manager hands on|   |
+|      |            |Linux installation using iso|    |
+|      |            |Directory structure  |     |
+|      |            |Editors       |   |
+|Day 3 |Scripting-1 |Shell scripting|120 min.|
+|      |            |She-bang line in shell|  |
+|      |            |Command line arguments|    |
+|      |            |Variables|    |
+|      |            |Loops    |    |
+|      |            |Case statement|     |
+|      |            |Getopts       |     |
+|      |            |Functions     |     |
+|      |            |Regular expressions|    |
+|      |            |grep          |    |
+|      |            |Awk           |    |
+|Day 4 |Scripting-2 |Python scripting|120 mint.|
+|      |            |Python Introduction|     |
+|      |            |Features of Python|    |
+|      |            |Python vs Perl|     |
+|      |            |Python vs shell|    |
+|      |            |Interactive mode of programming using python|   |
+|      |            |Reserved words|     |
+|      |            |Python indentation|   |
+|      |            |Python variables|    |
+|      |            |Python data types|   |
+|      |            |Numbers    |     |
+|      |            |Strings    |     |
+|      |            |Lists      |     |
+|      |            |Tuples     |     |
+|      |            |Dictionaries|     |
+|      |            |Loops     |     |
+|      |            |Operators   |   |
+|      |            |Break      |    |
+|      |            |Continue   |    |
+|      |            |Command line arguments|    |
+|      |            |Functions|    |
+|      |            |Lambda functions|   |
+|      |            |Modules    |     |
+|      |            |Files  |     |
+|      |            |Exception Handling|   |
+|      |            |Object Oriented concepts|   |
+|      |            |Class & Object    |    |
+|      |            |Inheritance|    |
+|      |            |Polymorphism|     |
+|      |            |Abstraction|     |
+|      |            |Method overloading|   |
+|      |            |Real time modules/scripts used |    |
 
 ### **4. Configuration Management tools**
 
