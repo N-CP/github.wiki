@@ -110,171 +110,78 @@ are:
 |      |            |Abstraction|     |
 |      |            |Method overloading|   |
 |      |            |Real time modules/scripts used |    |
-
-### **4. Configuration Management tools**
-
-**a. Chef:**
-
-* Introduction to Chef:
-
-* What is chef
-
-* Difference between Chef open source and enterprise
-
-* Chef Architecture
-
-* Chef components
-
-* Chef server
-
-* Chef work station
-
-* Chef client
-
-* Installation of chef components on different machines
-
-* Configuration of chef server, work station and development kit
-
-* What is boot strap method
-
-* How to add clients to chef server
-
-* What is cook book and recipe
-
-* How to write cookbooks, recipes
-
-* How to search clients on command line from server
-
-* Knife command utility
-
-* Chef-serve-ctl utility
-
-* Chef-client utility
-
-* How to run cookbooks on clients
-
-* How to download cookbooks and apply on clients
-
-* How to write our own cookbooks
-
-* Templates
-
-* Source files
-
-* Roles in chef
-
-* Environment in chef
-
-* Data bags in chef
-
-* Search criterion in Chef
-
-**b. Ansible**
-
-* Introduction to Ansible
-
-* Ansible Architecture
-
-* Ansible terminology
-
-* Ansible commands
-
-* How to add nodes to server
-
-* Ansible installation and configuration
-
-* Installing ssh on nodes
-
-* Generating the keys
-
-* Components of Ansbile
-
-* Inventory
-
-* Configuration
-
-* Modules
-
-* Playbooks
-
-* Global Configuration
-
-* Roles
-
-* Tags
-
-* How to write playbooks
-
-* PYYAML overview
-
-* How to write playbooks
-
-* Ansible modules
-
-* Ansible Roles
-
-* Ansible Galaxy
-
-* How to download playbooks from Galaxy
-
-* Realtime playbooks
-
-### **5. Monitoring tools**
-
-**Nagios:**
-
-* Nagios Introduction
-
-* Nagios Architecture
-
-* How to install Nagios
-
-* How to configure Nagios
-
-* Plugins in Nagios
-
-* How to add servers to Nagios
-
-* NRPE – Nagios Remote Plugin Executor
-
-* How to configure plugins on remote nodes
-
-* Monitoring with Nagios
-
-* Using the default plugins
-
-* Writing our plugins
-
-
-### **6. Version control tools**
-
-* Git and GitHub:
-
-* Introduction
-
-* What is the difference between GIT and GITHUB
-
-* How to install GIT
-
-* How to use GIT
-
-* Git fetch
-
-* Git pull
-
-* Git life cycle
-
-### **7. Continuous Integration tools:**
-
-**a. Jenkins:**
-
-* What is Jenkins
-
-* Introduction
-
-* How to install and configure Jenkins
-
-* How to achieve Continuous Integration with Jenkins
+|Day 5 |Configuration Management tools - 1|Chef|180 min.|
+|      |            |Introduction to Chef|    |
+|      |            |What is chef    |      |
+|      |            |Difference between Chef open source and enterprise|  |
+|      |            |Chef Architecture |       |
+|      |            |Chef components  |     |
+|      |            |Chef server|     |
+|      |            |Chef work station|    |
+|      |            |Chef client|    |
+|      |            |Installation of chef components on different machines|  |
+|      |            |Configuration of chef server, work station and development kit|   |
+|      |            |What is boot strap method|     |
+|      |            |How to add clients to chef server|     |
+|      |            |What is cook book and recipe|     |
+|      |            |How to write cookbooks, recipes|   |
+|      |            |How to search clients on command line from server|   |
+|      |            |Knife command utility|     |
+|      |            |Chef-serve-ctl utility|   |
+|      |            |Chef-client utility|    |
+|      |            |How to run cookbooks on clients|    |
+|      |            |How to download cookbooks and apply on clients|   |
+|      |            |How to write our own cookbooks|      |
+|      |            |Templates|    |
+|      |            |Source files|   |
+|      |            |Roles in chef|    |
+|      |            |Environment in chef|    |
+|      |            |Data bags in chef|   |
+|      |            |Search criterion in Chef|    |
+|Day 6 |Configuration Management tools - 1|Ansible|180 min.|
+|      |            |Introduction to Ansible|     |
+|      |            |Ansible Architecture|     |
+|      |            |Ansible terminology|     |
+|      |            |Ansible commands|     |
+|      |            |How to add nodes to server|    |
+|      |            |Ansible installation and configuration|   |
+|      |            |Installing ssh on nodes|    |
+|      |            |Generating the keys|    |
+|      |            |Components of Ansible|   |
+|      |            |Configuration|   |
+|      |            |Modules      |    |
+|      |            |Playbooks    |    |
+|      |            |Global Configuration|     |
+|      |            |Roles   |   |
+|      |            |Tags    |    |
+|      |            |How to write playbooks|   |    
+|      |            |Ansible Galaxy|    |
+|      |            |How to download playbooks from Galaxy|    |
+|      |            |Realtime playbooks|     |
+|Day 7 |Monitoring tools|Nagios:Nagios Introduction|180 min.|
+|      |             |Nagios Architecture|   |
+|      |             |How to install Nagios|   |
+|      |             |How to configure Nagios|
+|      |             |Plugins in Nagios|    |
+|      |             |How to add servers to Nagios|   |
+|      |             |NRPE – Nagios Remote Plugin Executor|    |
+|      |             |How to configure plugins on remote nodes|   |
+|      |             |Monitoring with Nagios|   |
+|      |             |Using the default plugins|    |  
+|      |             |Writing our plugins|     |
+|Day 8 |Version control tools|Git and GitHub|120 min.|
+|      |             |Introduction  |      |
+|      |             |What is the difference between GIT and GITHUB|  |
+|      |             |How to install GIT|     |
+|      |             |How to use GIT|    |
+|      |             |Git fetch|    |
+|      |             |Git pull & git Commit  |   |
+|      |             |Git life cycle |    |
+|Day 9 |Continuous Integration tools - 1|Jenkins|120 min.|
+|      |              |What is Jenkins|    |
+|      |              |Introduction|      |
+|      |              |How to install and configure Jenkins|    |
+|      |              |How to achieve Continuous Integration with Jenkins|    |
 
 * Jenkins Jobs
 
