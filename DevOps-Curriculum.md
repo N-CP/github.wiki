@@ -22,6 +22,15 @@ are:
 
 6. Release Manager
 
+## **Course Curriculum**
+
+     * Duration      : 12 Days
+     * Description   : DevOps
+     * Objective     : Understating of Devops Tools and Technology 
+     * Prerequisite  : Basic Understanding of linux and Basic understanding programming
+     * Training      : Webx
+       Methodology
+     * Level         : 
 ## **Course Content**
 
 
@@ -182,83 +191,41 @@ are:
 |      |              |Introduction|      |
 |      |              |How to install and configure Jenkins|    |
 |      |              |How to achieve Continuous Integration with Jenkins|    |
-
-* Jenkins Jobs
-
-* How to schedule jobs in Jenkins
-
-* How to integrate Jenkins with Ant
-
-* How to integrate Jenkins with Maven
-
-* How to integrate Jenkins with Slack
-
-* How to integrate Jenkins with Shell scripts
-
-* How to integrate Jenkins with Python scripts
-
-* Jenkins dashboard
-
-* Jenkins authentication
-
-* Jenkins plugins – how to download and use
-
-* Parameterizing the build
-
-* One click regression
-
-**b.Dockers :**
-
-* Introduction to Dockers
-
-* Installing dockers
-
-* What are containers
-
-* How to manage dockers from machine
-
-* Docker pull
-
-* Docker run
-
-* Docker attach
-
-* Exploring Docker hub
-
-* Pulling images from hub
-
-### **8. Virtualization**
-
-* What is virtualization
-
-* Different virtualization models
-
-* Physical Partitioning - LPARs
-
-* Bare metal hypervisor – Vmware ESX servers
-
-* Hosted OS virtualization – KVM
-
-* Software Partitioning - Dockers
-
-### **9. Cloud Computing:**
-
-* Introduction to Cloud
-
-* Cloud features:
-
-* Elasticity
-
-* Pay as you use
-
-* Different models of Cloud:
-
-* Iaas – Infrastructure as service
-
-* Paas – Platform as service
-
-* Saas – Software as service
-
-### **AWS Overview**
-
-### **Azure Overview**
+|      |              |Jenkins Jobs|    |
+|      |              |How to schedule jobs in Jenkins|    |
+|      |              |How to integrate Jenkins with Ant|   |
+|      |              |How to integrate Jenkins with Maven|   |
+|      |              |How to integrate Jenkins with Slack|   |
+|      |              |How to integrate Jenkins with Shell scripts|   |
+|      |              |How to integrate Jenkins with Python scripts|    |
+|      |              |Jenkins dashboard|     |
+|      |              |Jenkins authentication|     |
+|      |              |Jenkins plugins – how to download and use|   |
+|      |              |Parameterizing the build|    |
+|      |              |One click regression|    |
+|Day 10|Continuous Integration tools - 2|Dockers       |180 min.|
+|      |              |Introduction to Dockers|    
+|      |              |Installing dockers|    |
+|      |              |What are containers|    |
+|      |              |How to manage dockers from machine|    |
+|      |              |Docker pull |     |
+|      |              |Docker run  |    |
+|      |              |Docker attach|    |    
+|      |              |Exploring Docker hub|   |
+|      |              |Pulling images from hub|   |
+|Day 11|Virtualization|What is virtualization|120 min|
+|      |              |Different virtualization models|  |
+|      |              |Physical Partitioning - LPARs|  |
+|      |              |Bare metal hypervisor – Vmware ESX servers|  |
+|      |              |Hosted OS virtualization – KVM|
+|      |              |Software Partitioning - Dockers|    |
+|Day 12|Cloud Computing|Introduction to Cloud|120 mint.|
+|      |               |Cloud features|   |
+|      |               |Elasticity|     |
+|      |               |Pay as you use|  |
+|      |               |Different models of Cloud|    |
+|      |               |Iaas – Infrastructure as service|   |
+|      |               |Paas – Platform as service|   |
+|      |               |Saas – Software as service|   |
+|      |               |AWS Overview|     |
+|      |               |Azure Overview|   |
