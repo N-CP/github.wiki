@@ -21,7 +21,7 @@
 
         $ vi script.spec
 
-       *Following is a content of file.
+* **Following is a content of file.**
 
         Summary:   None
         Name:      script
@@ -43,18 +43,18 @@
 
         $ rpmbuild –bb scrip.spec
 
-*You might get below error
+* **You might get below error**
         
 <kbd>![1](https://github.com/N-CP/github/blob/master/1.jpg)</kbd>
 
-*To resolve this run below command
+* **To resolve this run below command**
 
        $setarch i686 rpmbuild –ba script.spec
 
-* You will get following result
+* **You will get following result**
 
 <kbd>![2](https://github.com/N-CP/github/blob/master/2.jpg)</kbd>
 
-* Following rpm file get created
+* **Following rpm file get created**
 
 <kbd>![3](https://github.com/N-CP/github/blob/master/3.jpg)</kbd>
