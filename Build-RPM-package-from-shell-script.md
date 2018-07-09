@@ -1,7 +1,8 @@
 # Build RPM package from shell script
 
-### **Requirement**:- We have one shell script called generate_kickstart.sh and it needs to be converted into rpm package.
-                      For that we have to perform following steps.
+### **Requirement**:- 
+
+"We have one shell script called generate_kickstart.sh and it needs to be converted into rpm package.For that we have to perform following steps".
 
 ### Step-1:- Set up the RPM build environment as follow
 
