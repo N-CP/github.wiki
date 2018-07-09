@@ -13,48 +13,59 @@
           %_topdir     /$HOME/rpms
           %_tmppath    %{_topdir}/tmp
 
-### Step-3:-Create the following directory and copy the script file in this location
+Step-3:-Install RHEL packages for RPM
 
-        $ mkdir -p rpms/BUILDROOT/script-1.0-1.i386/usr/bin/
+        $ yum install gcc rpm-build rpm-devel rpmlint make python bash coreutils diffutils patch rpmdevtools
 
-### Step-4:-) Create script.spec file in home location as follow
+### Step-4:-Create your first rpm package
+ 
+* **Add the script file to the location (/usr/bin/)**
 
-        $ vi script.spec
+* **Create test.spec file using following command**
+
+        $ vi hello.spec
 
 * **Following is a content of file.**
 
-        Summary:   None
-        Name:      script
-        Version:   1.0
-        Release:   1
-        License:   GPL                             
-        Group:     None          
-        Packager:  Jerry Donut <jerry@donut.com>
-        BuildArchitectures: i386
-        BuildRoot: /root/rpms/BUILDROOT/script-1.0-1.i386
-       
-        %description  
-        No description
+       Name:       script
+       Version:    1
+       Release:    1
+       Summary:    Most simple RPM package
+       License:    FIXME
 
-        %files
-        /usr/bin/script.sh
+       %description
+       This is my first RPM package, which does nothing.
+
+       %prep
+       # we have no source, so nothing here
+
+       %install
+       mkdir -p %{buildroot}/usr/bin/
+       install -m 755 generate_kickstart.sh %{buildroot}/usr/bin/generate_kickstart.sh
+
+       %files
+       /usr/bin/generate_kickstart.sh
+
+       %changelog
+       # let skip this for now
+
 
 ### Step-5:-Run following command to build RPM package
 
-        $ rpmbuild –bb scrip.spec
+        $ rpmdev-setuptree
 
-* **You might get below error**
-        
-<kbd>![1](https://github.com/N-CP/github/blob/master/1.jpg)</kbd>
-
-* **To resolve this run below command**
-
-       $setarch i686 rpmbuild –ba script.spec
+        $ rpmbuild -ba hello.spec
 
 * **You will get following result**
 
-<kbd>![2](https://github.com/N-CP/github/blob/master/2.jpg)</kbd>
+<kbd>![4](https://github.com/N-CP/github/blob/master/4.JPG)</kbd>
 
-* **Following rpm file get created**
+* **You can check the installation by performing following operation**
 
-<kbd>![3](https://github.com/N-CP/github/blob/master/3.jpg)</kbd>
+        $rpm -ivh <package name>    (Installation of rpm package)
+
+        $rpm -ql <package name>     (Check status)
+
+        $rpm -e <package name>      (uninstall the package)
+
+<kbd>![5](https://github.com/N-CP/github/blob/master/5.JPG)</kbd>
