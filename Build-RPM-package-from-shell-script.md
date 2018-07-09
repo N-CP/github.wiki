@@ -21,7 +21,7 @@ Step-3:-Install RHEL packages for RPM
  
 * **Add the script file to the location (/usr/bin/)**
 
-* **Create test.spec file using following command**
+* **Create hello.spec file using following command**
 
         $ vi hello.spec
 
