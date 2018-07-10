@@ -107,5 +107,9 @@ Step-6:-To start/stop the Amazon Inspector Agent run following commands
 <kbd>![8](https://github.com/N-CP/github/blob/master/8.JPG)</kbd>
 
 
+Reference Links:
 
+https://docs.aws.amazon.com/inspector/latest/userguide/inspector_installing-uninstalling-agents.html
+
+https://docs.aws.amazon.com/inspector/latest/userguide/inspector_verify-sig-agent-download-linux.html
 
