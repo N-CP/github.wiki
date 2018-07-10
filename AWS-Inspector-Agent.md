@@ -4,9 +4,9 @@ Amazon Inspector enables you to analyze the behavior of your AWS resources and h
 
 ### **Installation Steps**
 
-Step-1:-Sign in to your EC2 instance running a Linux-based operating system where you want to install the Amazon Inspector Agent
+### Step-1:-Sign in to your EC2 instance running a Linux-based operating system where you want to install the Amazon Inspector Agent
 
-Step-2:-Download the agent installation script by running one of the following commands
+### Step-2:-Download the agent installation script by running one of the following commands
 
         $wget https://d1wk0tztpsntt1.cloudfront.net/linux/latest/install
 
@@ -16,7 +16,7 @@ Step-2:-Download the agent installation script by running one of the following c
 
 <kbd>![14](https://github.com/N-CP/github/blob/master/14.JPG)</kbd>
 
-Step-3:-Verify that the Amazon Inspector Agent installation script is not altered or corrupted.
+### Step-3:-Verify that the Amazon Inspector Agent installation script is not altered or corrupted.
 
 * Install the GPG Tools
 
@@ -88,17 +88,17 @@ Step-3:-Verify that the Amazon Inspector Agent installation script is not altere
 
 If the output contains the phrase Good signature from "Amazon Inspector <inspector@amazon.com>", it means that the signature has successfully been verified, and you can proceed to run the Amazon Inspector installation script.
 
-Step-4:-To install the agent, run 
+### Step-4:-To install the agent, run 
 
         $sudo bash install.
 
 <kbd>![7](https://github.com/N-CP/github/blob/master/7.JPG)</kbd>
 
-Step-5:-To verify that the Amazon Inspector Agent is running
+### Step-5:-To verify that the Amazon Inspector Agent is running
 
         $sudo /opt/aws/awsagent/bin/awsagent status
 
-Step-6:-To start/stop the Amazon Inspector Agent run following commands
+### Step-6:-To start/stop the Amazon Inspector Agent run following commands
  
         $sudo /etc/init.d/awsagent start
 
@@ -107,7 +107,7 @@ Step-6:-To start/stop the Amazon Inspector Agent run following commands
 <kbd>![8](https://github.com/N-CP/github/blob/master/8.JPG)</kbd>
 
 
-Reference Links:
+### Reference Links:
 
 https://docs.aws.amazon.com/inspector/latest/userguide/inspector_installing-uninstalling-agents.html
 
