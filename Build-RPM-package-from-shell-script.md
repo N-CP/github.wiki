@@ -73,3 +73,8 @@ Step-3:-Install RHEL packages for RPM
         $rpm -e <package name>      (uninstall the package)
 
 <kbd>![5](https://github.com/N-CP/github/blob/master/5.JPG)</kbd>
+
+
+### Reference Link:
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html-single/rpm_packaging_guide/index
