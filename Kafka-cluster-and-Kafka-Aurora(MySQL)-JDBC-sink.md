@@ -1,4 +1,6 @@
-## **KAFKA cluster and CDC setup**(e.g. For 3 nodes cluster)
+## **KAFKA cluster and  Kafka-Aurora(MySQL) JDBC sink setup**(e.g. For 3 nodes cluster) 
+
+### **Use-Case**:-In this setup we are going to send data from kafka avro producer to aws aurora mysql database. For this we are using avro converter to convert schema.
 
 Step1:- Install java8 on each server(login to root)
 
