@@ -196,7 +196,7 @@ After the wizard finishes, you are shown the main view with two panes. The left 
 * Optionally, you can select Enable logging. If you enable logging, you will incur additional Amazon CloudWatch charges for the creation of CloudWatch logs. For this walkthrough, logs are not necessary.
 
 
-<kbd>![m16](https://github.com/N-CP/github/blob/master/migration16.jpg)</kbd>
+<kbd>![m16](https://github.com/N-CP/github/blob/master/migration16.png)</kbd>
 
 * Leave the Advanced settings at their default values.
 
