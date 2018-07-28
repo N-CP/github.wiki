@@ -109,11 +109,134 @@ After the wizard finishes, you are shown the main view with two panes. The left 
 
 * In the source Oracle database, open the context (right-click) menu for the your schema, and choose Convert Schema. The selected schema is created in the target Amazon Aurora MySQL database.
 
-<kbd>![m10](https://github.com/N-CP/github/blob/master/migration10.jpg)</kbd>
+<kbd>![m11](https://github.com/N-CP/github/blob/master/migration11.jpg)</kbd>
 
 * In the target Amazon Aurora MySQL database pane, open the context (right-click) menu for the your schema, and choose Apply to database.
 
-<kbd>![m11](https://github.com/N-CP/github/blob/master/migration11.jpg)</kbd>
+<kbd>![m12](https://github.com/N-CP/github/blob/master/migration12.jpg)</kbd>
 
 * At this point, you have successfully used the AWS Schema Conversion Tool to generate a database migration assessment report, and you’ve written the selected schema in the target Amazon Aurora MySQL.
+
+### Step3:- Migrate data from the source to the target using AWS DMS(Database Migration Service)
+
+* Sign in to the AWS Management Console, and select AWS DMS and choose Create Migration.Choose Next to start a database migration from the console's Welcome page.
+
+|Parameter   |	value|
+|------------|-------|
+|Name	|Type DMSdemo-repserver.|
+|Description	|Type a brief description, such as DMS demo replication server.|
+|Instance class |Choose dms.t2.medium. This instance class is large enough to migrate a small set of tables.|
+|VPC	|Choose DMSDemoVPC, which is the VPC that was created by the CloudFormation stack.|
+|Multi-AZ    |	Choose No.|
+|Publicly accessible|	Leave this item selected.|
+
+
+* choose Next.
+
+### Step4:- Create AWS DMS source and target endpoints
+
+* To specify source or target database endpoints using the AWS console
+* Specify your connection information for the source Oracle database and the target Amazon Aurora MySQL database. 
+* The following table describes the source settings.
+
+|Parameter   |	Value  |
+|------------|---------|
+|Endpoint Identifier |Type Orasource (the Amazon RDS Oracle endpoint).|
+|Source Engine	|Choose oracle.|
+|Server name	|Provide the Oracle DB instance name. such as "do1xa4grferti8y.cqiw4tcs0mg7.us-west-2.rds.amazonaws.com".|
+|Port|	Type 1521.|
+|SSL mode|	Choose None.|
+|Username	|Type your username|
+|Password	|Provide the password for the Oracle DB instance.|
+|SID|	Provide the Oracle database name.|
+
+* The following table describes the target settings.
+
+|Parameter| value |
+|---------|-------|
+|Endpoint Identifier	|Type Aurtarget (the Amazon Aurora MySQL endpoint).|
+|Target Engine|	Choose aurora.|
+|Servername	|Provide the Aurora MySQL DB instance name.|
+|Port	|Type 3306.|
+|SSL mode|	Choose None.|
+|Username	|Type your username.|
+|Password	|Provide the password for the Aurora MySQL DB instance.|
+
+* The completed page should look like the following:
+
+
+<kbd>![m13](https://github.com/N-CP/github/blob/master/migration13.jpg)</kbd>
+
+* In order to disable foreign key checks during the initial data load, you must add the following commands to the target Aurora MySQL DB instance. In the Advanced section, shown following, type the following commands for Extra connection attributes: initstmt=SET FOREIGN_KEY_CHECKS=0, autocommit=1
+
+
+<kbd>![m14](https://github.com/N-CP/github/blob/master/migration14.jpg)</kbd>
+
+* Choose Next.
+
+### Step5:- Create and run your DMS migration task
+
+* On the Create Task page, specify the task options. The following table describes the settings.
+
+|Parameter |	Value|
+|----------|---------|
+|Task name	|Type migratehrschema.|
+|Task description|	Type a description for the task.|
+|Source endpoint|	Shows orasource (the Amazon RDS Oracle endpoint).|
+|Target endpoint|	Shows aurtarget (the Amazon Aurora MySQL endpoint).|
+|Replication instance|	Shows DMSdemo-repserver (the AWS DMS replication instance created in an earlier step).|
+|Migration type|	Choose the option Migrate existing data.|
+|Start task on create|	Select this option.|
+
+* The page should look like the following:
+
+<kbd>![m15](https://github.com/N-CP/github/blob/master/migration15.jpg)</kbd>
+
+* Under Task Settings, choose Do nothing for Target table preparation mode, because you have already created the tables through Schema Migration Tool. Because this migration doesn't contain any LOBs, you can leave the LOB settings at their defaults.
+* Optionally, you can select Enable logging. If you enable logging, you will incur additional Amazon CloudWatch charges for the creation of CloudWatch logs. For this walkthrough, logs are not necessary.
+
+
+<kbd>![m16](https://github.com/N-CP/github/blob/master/migration16.jpg)</kbd>
+
+* Leave the Advanced settings at their default values.
+
+* Choose Table mappings, choose Default for Mapping method, and then choose HR for Schema to migrate.
+
+* The completed section should look like the following.
+
+<kbd>![m17](https://github.com/N-CP/github/blob/master/migration17.jpg)</kbd>
+
+* Choose Create task. The task will begin immediately.The Tasks section shows you the status of the migration task.
+
+<kbd>![m18](https://github.com/N-CP/github/blob/master/migration18.jpg)</kbd>
+
+### Step6:- To verify your data migration completed successfully
+
+* On the navigation pane, choose Tasks.
+
+* Choose your migration task (migratehrschema).
+
+* Choose the Table statistics tab, shown following.
+
+
+<kbd>![m19](https://github.com/N-CP/github/blob/master/migration19.jpg)</kbd>
+
+
+* Now you can see your data into mysql database
+
+* Oracle DB data
+
+
+<kbd>![m20](https://github.com/N-CP/github/blob/master/migration20.jpg)</kbd>
+
+* Loaded to mysql
+
+
+<kbd>![m21](https://github.com/N-CP/github/blob/master/migration21.jpg)</kbd>
+
+
+
+
+
+
 
