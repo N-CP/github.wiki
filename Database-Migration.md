@@ -68,4 +68,52 @@ http://www.java2s.com/Code/Jar/m/Downloadmysqlconnectorjavajar.htm
 
 Goto  “Settings -> Global Setting -> Drivers
 
-<kbd>![m1](https://github.com/N-CP/github/blob/master/migration2.png)</kbd>
+<kbd>![m2](https://github.com/N-CP/github/blob/master/migration2.jpg)</kbd>
+
+* Convert existing database schema from source to target using AWS SCT
+
+* Launch AWS SCT and Choose File, New Project Wizard.
+
+<kbd>![m3](https://github.com/N-CP/github/blob/master/migration3.jpg)</kbd>
+
+
+* In the wizard, provide a name for the project. Choose Oracle as the source, and choose Next.
+
+<kbd>![m4](https://github.com/N-CP/github/blob/master/migration4.jpg)</kbd>
+
+* Provide the Oracle database connection information. Choose Test Connection to ensure that AWS SCT can connect to the Oracle source successfully. Choose Next. 
+
+
+<kbd>![m5](https://github.com/N-CP/github/blob/master/migration5.jpg)</kbd>
+
+
+* Choose the schema to be migrated, and choose Next. 
+
+<kbd>![m6](https://github.com/N-CP/github/blob/master/migration6.jpg)</kbd>
+
+
+* Next you are presented with a Database Migration Assessment Report that provides insights into the migration challenges for various target database engines. This report can help you understand the challenges and choose a target database most suitable for migration. In this post, we are using Amazon Aurora MySQL as the target engine. You can download the report as needed. Choose Next. 
+
+<kbd>![m7](https://github.com/N-CP/github/blob/master/migration7.jpg)</kbd>
+
+* In the target section, provide the Aurora MySQL cluster information. Choose Test Connection to ensure that AWS SCT can connect to the Aurora target successfully. Choose Finish
+
+<kbd>![m8](https://github.com/N-CP/github/blob/master/migration8.jpg)</kbd>
+
+
+After the wizard finishes, you are shown the main view with two panes. The left pane is the source Oracle database, and the right is the target Amazon Aurora MySQL database. To generate a more specific and detailed assessment report, open the context (right-click) menu for the your schema in the source, and choose Create Report
+
+<kbd>![m9](https://github.com/N-CP/github/blob/master/migration9.jpg)</kbd>
+
+* AWS SCT is a powerful tool that converts the schema, functions, and stored procedure from the source database to the target database along with action Items.
+
+* In the source Oracle database, open the context (right-click) menu for the your schema, and choose Convert Schema. The selected schema is created in the target Amazon Aurora MySQL database.
+
+<kbd>![m10](https://github.com/N-CP/github/blob/master/migration10.jpg)</kbd>
+
+* In the target Amazon Aurora MySQL database pane, open the context (right-click) menu for the your schema, and choose Apply to database.
+
+<kbd>![m11](https://github.com/N-CP/github/blob/master/migration11.jpg)</kbd>
+
+* At this point, you have successfully used the AWS Schema Conversion Tool to generate a database migration assessment report, and you’ve written the selected schema in the target Amazon Aurora MySQL.
+
