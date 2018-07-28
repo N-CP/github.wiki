@@ -208,7 +208,7 @@ After the wizard finishes, you are shown the main view with two panes. The left 
 
 * Choose Create task. The task will begin immediately.The Tasks section shows you the status of the migration task.
 
-<kbd>![m18](https://github.com/N-CP/github/blob/master/migration18.jpg)</kbd>
+<kbd>![m18](https://github.com/N-CP/github/blob/master/migration18.png.jpg)</kbd>
 
 ### Step6:- To verify your data migration completed successfully
 
@@ -219,7 +219,7 @@ After the wizard finishes, you are shown the main view with two panes. The left 
 * Choose the Table statistics tab, shown following.
 
 
-<kbd>![m19](https://github.com/N-CP/github/blob/master/migration19.jpg)</kbd>
+<kbd>![m19](https://github.com/N-CP/github/blob/master/migration19.png.jpg)</kbd>
 
 
 * Now you can see your data into mysql database
@@ -227,12 +227,12 @@ After the wizard finishes, you are shown the main view with two panes. The left 
 * Oracle DB data
 
 
-<kbd>![m20](https://github.com/N-CP/github/blob/master/migration20.jpg)</kbd>
+<kbd>![m20](https://github.com/N-CP/github/blob/master/migration20.png.jpg)</kbd>
 
 * Loaded to mysql
 
 
-<kbd>![m21](https://github.com/N-CP/github/blob/master/migration21.jpg)</kbd>
+<kbd>![m21](https://github.com/N-CP/github/blob/master/migration21.png.jpg)</kbd>
 
 
 
